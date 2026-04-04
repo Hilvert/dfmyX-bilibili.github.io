@@ -178,11 +178,11 @@ const storyScenes = {
     ]
   },
   win: {
-    text: "任务成功，你带着奖励返回基地。",
+    text: "任务成功！",
     choices: []
   },
   lose: {
-    text: "本次冒险失败，但你获得了新的情报。",
+    text: "本次冒险失败，但你也没成功过。",
     choices: []
   }
 };
